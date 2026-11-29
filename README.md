@@ -14,7 +14,8 @@ End-to-end PostgreSQL data analytics portfolio project focused on retail banking
 - **`accounts`**: Multi-currency customer accounts (`UZS`, `USD`) and account statuses (`Active`, `Closed`, `Frozen`).
 - **`loans`**: Loan portfolio details including principal amounts, interest rates, loan types, statuses, and `days_past_due`.
 - **`transactions`**: Customer financial transactions (`Completed`, `Failed`, `Pending`) with amounts in `UZS`.
-
+- 
+<img width="997" height="690" alt="Screenshot 2026-11-29 133906" src="https://github.com/user-attachments/assets/1d1da2cf-4bf9-4139-8bba-b65b6fe426b7" />
 ## Key Analytical Modules
 
 1. **Database & Portfolio Overview (Queries 1–2)**
