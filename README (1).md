@@ -32,6 +32,8 @@ branches --< customers --< accounts --< transactions
 
 Amounts of USD accounts are converted to UZS in the `amount_uzs` column at a fixed rate of 1 USD = 12,500 UZS.
 
+<img width="997" height="690" alt="Screenshot 2026-11-29 133906" src="https://github.com/user-attachments/assets/4f08ef84-5109-4f28-a5b1-abdabbb32633" />
+
 ## Files
 
 | File | Description |
